@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for YoLink completed (no logo: the official site is unreadable)
@@ -110,7 +112,8 @@ the notes of the version's GitHub Release.
 - `LICENSE` (Apache-2.0) and `THIRD_PARTY_NOTICES.md` (yolink-api, MIT),
   copied into the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/LM1LC3N7/gladys-yolink/compare/v0.1.1...v0.1.2
