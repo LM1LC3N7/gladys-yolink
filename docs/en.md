@@ -218,5 +218,4 @@ refused on both).
   arrive only at each full refresh, over HTTPS (lower "Full refresh interval"
   to 10 minutes for fresher values). The status then reads "Live events off".
 
-YoLink is a trademark of YoSmart; this integration is not affiliated with
-YoSmart.
+YoLink and its logo are trademarks of YoSmart Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by YoSmart Inc.

@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for YoLink completed (no logo: the official site is unreadable)
+
 ## [0.2.1] - 2026-12-04
 
 ### Security

@@ -120,6 +120,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the logic ported from yolink-api (MIT)
-is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). YoLink is a
-trademark of YoSmart; this project is not affiliated
-with YoSmart.
+is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). YoLink and its logo are trademarks of YoSmart Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by YoSmart Inc.

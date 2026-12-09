@@ -241,5 +241,4 @@ aussi sans TLS ; une connexion TLS est refusée sur les deux).
   pour des valeurs plus fraîches). L'état indique alors « Événements en direct
   désactivés ».
 
-YoLink est une marque de YoSmart ; cette intégration est sans lien avec
-YoSmart.
+YoLink et son logo sont des marques de YoSmart Inc. Cette intégration est non officielle, sans lien avec YoSmart Inc. ni approuvée par YoSmart Inc.

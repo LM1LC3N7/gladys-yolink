@@ -78,6 +78,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (not found / unreadable): yosmart.com, shop.yosmart.com answer 403 (anti-bot, not bypassed), so no YoLink logo and no brand rules readable; doc.yosmart.com only shows the YoSmart company logo in its header, not the YoLink one. Holder YoSmart Inc. read in the footer of https://doc.yosmart.com. Trademark notice completed.
 - **Not a duplicate** (checked 2026-10-16): no YoLink service in the Gladys
   core (`server/services`), GitHub search "gladys yolink" finds only this
   repository (created 2026-10-16). YoLink devices are LoRa behind their hub,
